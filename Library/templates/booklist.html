@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    
+    <h1>Book Lists</h1>
+    
+    <a href="{% url 'bookform' %}">Add/create</a><br>
+    <a href="{% url 'home' %}" class="btn-back">Back to Home</a>
+   </br>
+<a href="{% url 'export-books' %}"> Export Books to Excel</a><br><br>
+
+    <form action="" method="GET">
+        <input type="search" placeholder="Serach here" name="search">
+        <input type="submit" value="submit">
+    </form>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Genre</th>
+                <th>Published</th>
+                <th>Author</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for i in books %}
+            <tr>
+                <td>{{ i.title }}</td>
+                <td>{{ i.genre }}</td>
+                <td>{{ i.published_date }}</td>
+                <td>{{ i.author.name }}</td>
+                <td>
+                    <a href="{% url 'update-book' i.pk %}" class="btn btn-sm btn-warning">Edit</a>
+                    <a href="{% url 'del_book' i.pk %}" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+ 
+    <nav aria-label="Page navigation example">
+  <ul class="pagination">
+    
+    {% if books.has_previous %}
+            <li class="page-item"><a class="page-link" href="?page={{books.previous_page_number}}">Previous</a></li>
+
+    {% endif %}
+        
+    {% for i in books.paginator.page_range %}
+    
+    {% if books.number == i %}
+        <li class="page-item">
+        <a class="page-link" href="?page={{i}}">{{i}}</a>
+    </li>
+   {% endif %}
+        
+    {% endfor %}
+        
+    
+    
+        
+    {% if books.has_next %}
+            <li class="page-item"><a class="page-link" href="?page={{books.next_page_number}}">Next</a></li>
+
+    {% endif %}
+        
+  </ul>
+</nav>
+
+        
+    
+{% endblock content %}

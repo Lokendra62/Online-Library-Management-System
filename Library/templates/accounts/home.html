@@ -1,0 +1,17 @@
+{ {% extends 'accounts/base1.html' %}}
+{% block content %}
+        
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to Library</title>
+</head>
+<body>
+    <h1>Welcome to Library Management System</h1>
+    <div>
+        <a href="{% url 'student_signup' %}"><button>Student Signup/Login</button></a>
+        <a href="/adminPanel/"><button>Admin Login</button></a>
+    </div>
+</body>
+</html>
+{% endblock %}

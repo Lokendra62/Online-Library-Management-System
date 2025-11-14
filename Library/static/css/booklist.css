@@ -1,0 +1,177 @@
+/* ---------- General Page ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.btn-back {
+  display: inline-block;
+  background: #568bdc;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background: #4a5568;
+}
+
+/* ---------- Title & Top Links ---------- */
+h1 {
+  text-align: center;
+  color: #2b6cb0;
+  margin-bottom: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #2b6cb0;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Top Buttons (Add & Export) ---------- */
+a[href*="bookform"],
+a[href*="export-books"] {
+  display: inline-block;
+  background-color: #2b6cb0;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+  transition: background 0.3s ease;
+}
+
+a[href*="bookform"]:hover,
+a[href*="export-books"]:hover {
+  background-color: #1e4e8c;
+}
+
+/* ---------- Search Box ---------- */
+form {
+  margin: 15px 0;
+  text-align: center;
+}
+
+form input[type="search"] {
+  padding: 8px 12px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  outline: none;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+form input[type="search"]:focus {
+  box-shadow: 0 0 5px rgba(43, 108, 176, 0.3);
+}
+
+form input[type="submit"] {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2b6cb0;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #1e4e8c;
+}
+
+/* ---------- Table Style ---------- */
+table {
+  width: 90%;
+  margin: 25px auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+  background-color: #2b6cb0;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* ---------- Action Buttons ---------- */
+.btn-warning {
+  background-color: #ecc94b;
+  color: #1a202c;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.btn-warning:hover {
+  background-color: #d69e2e;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #e53e3e;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.btn-danger:hover {
+  background-color: #c53030;
+}
+
+/* ---------- Pagination ---------- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.page-item {
+  margin: 0 5px;
+}
+
+.page-link {
+  display: inline-block;
+  padding: 8px 14px;
+  color: #2b6cb0;
+  background-color: #fff;
+  border-radius: 6px;
+  border: 1px solid #cbd5e0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.page-link:hover {
+  background-color: #2b6cb0;
+  color: white;
+  border-color: #2b6cb0;
+}

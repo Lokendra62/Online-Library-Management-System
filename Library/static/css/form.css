@@ -1,0 +1,94 @@
+/* ---------- General Page Style ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ---------- Centered Form Box ---------- */
+.form-container {
+  background-color: #ffffff;
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+/* ---------- Title ---------- */
+h1 {
+  text-align: center;
+  color: #2b6cb0;
+  margin-bottom: 25px;
+}
+
+/* ---------- Form Fields ---------- */
+form p {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+form label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+form input,
+form textarea,
+form select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border-color: #2b6cb0;
+  box-shadow: 0 0 5px rgba(43, 108, 176, 0.3);
+  background-color: #fff;
+}
+
+/* ---------- Submit Button ---------- */
+button {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #2b6cb0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #1e4e8c;
+}
+
+/* ---------- Back Link ---------- */
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #2b6cb0;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #1a365d;
+  text-decoration: underline;
+}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/author.css' %}">
+{% endblock extra_css %}
+
+{% block content %}
+<div class="container">
+    <h1>Author List</h1>
+    <a href="{% url 'authorform' %}" class="add-btn">+ Add New Author</a>
+  
+    <a href="{% url 'home' %}" class="btn-back">⬅ Back to Home</a>
+
+    <div class="author-grid">
+        {% for i in authors %}
+        <div class="author-card">
+            <h2>{{ i.name }}</h2>
+            <p><strong>Email:</strong> {{ i.email }}</p>
+            <p><strong>Bio:</strong> {{ i.bio }}</p>
+            <div class="actions">
+                <a href="{% url 'update-author' i.pk %}" class="edit-btn">Edit</a>
+                <a href="{% url 'del_author' i.pk %}" class="delete-btn">Delete</a>
+            </div>
+        </div>
+        {% empty %}
+        <p>No authors found.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock content %}

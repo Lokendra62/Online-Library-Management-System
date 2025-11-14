@@ -1,0 +1,32 @@
+{% extends 'accounts/base1.html' %}
+{% load static %}
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'student_css/booklist.css' %}">
+
+<div class="books-container">
+    <h2> Available Books</h2>
+
+    <form method="get" class="search-form">
+        <input type="text" name="q" placeholder="Search books...">
+        <button type="submit">Search</button>
+    </form>
+
+    <ul class="book-list">
+        {% for book in books %}
+        <li class="book-item">
+            <span class="book-title">{{ book.title }}</span>
+            <span class="book-author">by {{ book.author.name }}</span>
+            <a href="{% url 'borrow_book' book.id %}" class="borrow-btn">Borrow</a>
+        </li>
+        {% empty %}
+        <p>No books found.</p>
+        {% endfor %}
+    </ul>
+
+    <div class="profile-link">
+        <a href="{% url 'student_profile' %}">My Profile</a>
+    </div>
+</div>
+
+{% endblock %}

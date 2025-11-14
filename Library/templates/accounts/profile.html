@@ -1,0 +1,12 @@
+{% extends 'accounts/base1.html' %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'student_css/profile.css'%}">
+<h2>My Borrowed Books</h2>
+<ul>
+    {% for record in borrowed %}
+    <li>{{ record.book.title }} - Borrowed on {{ record.borrow_date }}</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'student_books' %}">Back to Books</a>
+{% endblock %}

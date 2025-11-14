@@ -1,0 +1,68 @@
+/* ---------- General Layout ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #2b6cb0;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #cbd5e0;
+}
+
+/* ---------- Main Content ---------- */
+.main-content {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.main-content h2 {
+  color: #2b6cb0;
+  margin-bottom: 10px;
+}
+
+.main-content p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2b6cb0;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 0.9rem;
+}

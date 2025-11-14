@@ -1,0 +1,177 @@
+/* ===========================
+   AUTHOR LIST PAGE CSS
+   =========================== */
+
+/* --- General Page Styling --- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.btn-back {
+  display: inline-block;
+  background: #718096;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background: #4a5568;
+}
+/* --- Page Container --- */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Page Title --- */
+h1 {
+  text-align: center;
+  color: #2b6cb0;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* --- Back Button --- */
+.btn-back {
+  display: inline-block;
+  background-color: #6c757d;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+/* --- Add Button --- */
+.add-btn {
+  display: inline-block;
+  background: #2b6cb0;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s;
+  margin-bottom: 25px;
+}
+
+.add-btn:hover {
+  background: #1e4e8c;
+  transform: translateY(-2px);
+}
+
+/* --- Author Grid Layout --- */
+.author-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* --- Author Card --- */
+.author-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.author-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.author-card h2 {
+  color: #2b6cb0;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.author-card p {
+  margin: 6px 0;
+  color: #555;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* --- Empty List Message --- */
+.author-grid p {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-style: italic;
+  color: #888;
+}
+
+/* --- Actions Buttons --- */
+.actions {
+  margin-top: 15px;
+}
+
+.actions a {
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-right: 8px;
+}
+
+.edit-btn {
+  background-color: #38a169;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #2f855a;
+}
+
+.delete-btn {
+  background-color: #e53e3e;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #c53030;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .add-btn, .btn-back {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+}

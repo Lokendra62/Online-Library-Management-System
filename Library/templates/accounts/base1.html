@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Library - Student Portal{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'student_css/base1.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Library Student Portal</h1>
+            <nav>
+                <a href="{% url 'student_home' %}">Home</a>
+                
+                <!-- <a href="{% url 'student_logout' %}">Logout</a> -->
+            </nav>
+            <div style="clear: both;"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        &copy; 2025 Library Management System. All Rights Reserved.
+    </footer>
+</body>
+</html>
